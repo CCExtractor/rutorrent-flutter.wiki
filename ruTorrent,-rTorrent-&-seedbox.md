@@ -12,6 +12,12 @@ rTorrent ⇒ The BitTorrent client, a console-based tool that also has an API to
 
 ruTorrent ⇒ A web interface for rTorrent that uses that API. It also does other things, for example, it can download torrents from an RSS feed. You configure RSS feeds in rutorrent's web interface, but there's also a backend service (written in PHP) that is part of rutorrent to do the actual download.
 
-Thus, our Flutter application talks with ruTorrent's backend service to provide a native interface.
+Thus, our Flutter application talks with ruTorrent's backend service to provide a native interface. <img src="https://github.com/CCExtractor/rutorrent-flutter/blob/master/assets/docs/ruTorrent%20Flutter%20Application%20Diagram.png">
 
-<img src="https://github.com/CCExtractor/rutorrent-flutter/blob/master/assets/docs/ruTorrent%20Flutter%20Application%20Diagram.png">
+### Seedbox
+
+A seedbox is a dedicated BitTorrent server. Oftentimes they are rented out by companies called seedbox providers.
+
+Seedboxes usually have a high speed Internet connection. This allows users to download torrents quickly and seed the torrents for a long time.
+
+You can learn more about seedbox [here](https://en.wikipedia.org/wiki/Seedbox).
