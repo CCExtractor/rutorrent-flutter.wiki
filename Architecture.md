@@ -29,7 +29,7 @@ So we create a new View Model for every screen on our app. The Services are acce
 <img src="https://user-images.githubusercontent.com/68644104/128574383-8de1b409-2f9c-4ff2-8d5e-f8e32ce44bc8.png" width="70%">
 </p>
 
-### Project Structure
+## Project Structure
 ```
 lib
 |
