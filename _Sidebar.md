@@ -1,19 +1,18 @@
 # Introduction
-### [Quick start](Quick-start)	 
+### [ruTorrent Mobile](Quick-start)
+### [ruTorrent & rTorrent](Quick-start)
 
-# Requirements	
+# Architecture	
+ [Coming Soon](Interfaces)
+
+# Requirements & Usage
  [Coming Soon](Interfaces)	
 
 # Setup and Configuration	
- [Coming Soon](Analysis-and-diagnostics)	
-
-# Architecture	
- [Coming Soon](Interfaces)	
-
-
+ [Coming Soon](Analysis-and-diagnostics)		
 
 # Testing	
  [Coming Soon](Analysis-and-diagnostics)	
 
 # Contribution
- [Coming Soon](Analysis-and-diagnostics)	
+ [Coming Soon](Analysis-and-diagnostics)
