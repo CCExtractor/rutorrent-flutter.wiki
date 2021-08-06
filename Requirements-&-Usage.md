@@ -14,9 +14,9 @@ If you find any difficulty to run ruTorrent and rTorrent on your system, you can
 [Here](https://buildwithmalik.medium.com/%EF%B8%8F-getting-started-with-rutorrent-flutter-setup-and-configuration-be183632cbce) is a detailed step by step configuration setup using docker.
 
 ### 4. Using dev environment
-If you're a beginner and you don't want to go through the above methods, you can use the development environment with the service locator which works on mock data by only changing one line of code in the entire project. To begin with that, head to _lib/main.dart_. 
+If you're a beginner and you don't want to go through the above methods, you can use the development environment with the service locator which works on mock data by only changing one line of code in the entire project. To begin with that, head to _lib/main.dart_. Inside the main() function, 
 
-Inside the main() function, change `setupLocator(environment: Environment.prod)` to `setupLocator(environment: Environment.dev)`. 
+change `setupLocator(environment: Environment.prod)` to `setupLocator(environment: Environment.dev)`. 
 
 Doing so, you've switched to development environment(dev) from the production environment(prod). Now you can login into the app using the following credentials -
 ```
