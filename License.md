@@ -1,5 +1,4 @@
-# License
-MIT License
+###   MIT License
 
 Copyright (c) 2020 CCExtractor Development
 
