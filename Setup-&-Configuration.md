@@ -20,7 +20,7 @@ flutter doctor
 
 4. For IOS
 - Uncomment ```platform :ios, '10.0'``` from ios/Podfile if commented
-- cd into the new ios directory```cd ios```
+- cd into the new ios directory ```cd ios```
 - From the ios directory ```pod install --verbose```
 
 5. Run the app:
