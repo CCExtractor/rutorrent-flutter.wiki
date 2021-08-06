@@ -29,13 +29,69 @@ So we create a new View Model for every screen on our app. The Services are acce
 <img src="https://user-images.githubusercontent.com/68644104/128574383-8de1b409-2f9c-4ff2-8d5e-f8e32ce44bc8.png" width="70%">
 </p>
 
+### Project Structure
 ```
 lib
 |
 +----app
+|
++----enums
+|
++----models
+|
++----services
 |    |
-|    +----app.dart
+|    +----api
+|    |
+|    +----functional_services
+|    |
+|    +----state_services
+|    |
+|    +----mock_data
+|    |
+|    +----services_info.dart
 |
++----theme
 |
++----ui
+|    |
+|    +----shared
+|    |
+|    +----views
+|    |    |
+|    |    +----download
+|    |    |
+|    |    +----history
+|    |    |
+|    |    +----settings
+|    |    |
+|    |    +----disk_explorer
+|    |    |
+|    |    +----front_page
+|    |    |
+|    |    +----home
+|    |    |
+|    |    +----login
+|    |    |
+|    |    +----media_player
+|    |    |
+|    |    +----rss_feed
+|    |    |
+|    |    +----rss_filters
+|    |    |
+|    |    +----splash
+|    |    |
+|    |    +----torrent_detail
+|    |    |
+|    |    +----torrent_list
+|    |
+|    +----widgets
+|         |
+|         +----dumb_widgets
+|         |
+|         +----smart_widgets
 |
++----utils
+|
++----main.dart
 ```
