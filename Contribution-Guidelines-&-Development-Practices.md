@@ -25,6 +25,13 @@ Engine • revision 91c9fc8fe0
 Tools • Dart 2.13.3
 ```
 * Follow [Stacked Architecture](https://pub.dev/packages/stacked) to learn about the foundation of practices used in the project.
+* The file naming convention used in the project is [Snakecase](https://en.wikipedia.org/wiki/Snake_case) naming convention and must be followed without fail.
+```
+Example -
+
+File names : services_info.dart, dev_api_service.dart, home_view.dart
+Folder names : api, disk_explorer, smart_widgets
+```
 * The colors, dimensions and any constant used for UI/UX design can be defined in its respective theme file in _/lib/ui/shared/shared_styles.dart_.
 * The practices mentioned in this [link](https://dart.dev/guides/language/effective-dart/documentation) must be followed without fail.
 
