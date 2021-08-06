@@ -15,7 +15,7 @@ ruTorrent ⇒ A web interface for rTorrent that uses that API. It also does othe
 Thus, our Flutter application talks with ruTorrent's backend service to provide a native interface. 
 
 <p align="center">
-<img src="https://github.com/CCExtractor/rutorrent-flutter/blob/master/assets/docs/ruTorrent%20Flutter%20Application%20Diagram.png" style="margin: auto;">
+<img src="https://github.com/CCExtractor/rutorrent-flutter/blob/master/assets/docs/ruTorrent%20Flutter%20Application%20Diagram.png">
 </p>
 
 ### Seedbox
