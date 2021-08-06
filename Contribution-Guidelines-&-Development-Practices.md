@@ -33,6 +33,7 @@ File names : services_info.dart, dev_api_service.dart, home_view.dart
 Folder names : api, disk_explorer, smart_widgets
 ```
 * The colors, dimensions and any constant used for UI/UX design can be defined in its respective theme file in _/lib/ui/shared/shared_styles.dart_.
+* Document the functions, classes and any logic implemented by you for every file required.
 * The practices mentioned in this [link](https://dart.dev/guides/language/effective-dart/documentation) must be followed without fail.
 
 ## Community
