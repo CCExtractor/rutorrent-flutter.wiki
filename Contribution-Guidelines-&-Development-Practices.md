@@ -24,7 +24,7 @@ Framework • revision d79295af24 (8 weeks ago) • 2021-06-11 08:56:01 -0700
 Engine • revision 91c9fc8fe0
 Tools • Dart 2.13.3
 ```
-* Follow [Stacked Architecture](https://pub.dev/packages/stacked) to learn about the foundation of practices used in the project.
+* Follow [Stacked Architecture](https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/) to learn about the foundation of practices used in the project.
 * The file naming convention used in the project is [Snakecase](https://en.wikipedia.org/wiki/Snake_case) naming convention and must be followed without fail.
 ```
 Example -
