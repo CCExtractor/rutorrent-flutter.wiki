@@ -2,7 +2,7 @@
 
 >The term  ‘RuTorrent’ is the combination of μTorrent and rTorrent. rTorrent is a text-oriented torrent client built on the Unix lib Torrent libraries whereas RuTorrent is a strong web front-end for the command line based torrent client “rTorrent”.
 
-### What is ruTorrent?
+## What is ruTorrent?
 
 RuTorrent is a web UI interface for a torrent application, rTorrent. It helps you to connect, manage,  remove torrents to your slot, monitor rTorrent settings, and do a lot of other things through its plugins. It is a highly powerful torrent application and has rich features. 
 
@@ -18,7 +18,7 @@ Thus, our Flutter application talks with ruTorrent's backend service to provide 
 <img src="https://github.com/CCExtractor/rutorrent-flutter/blob/master/assets/docs/ruTorrent%20Flutter%20Application%20Diagram.png">
 </p>
 
-### Seedbox
+## Seedbox
 
 A seedbox is a dedicated BitTorrent server. Oftentimes they are rented out by companies called seedbox providers.
 
