@@ -19,8 +19,12 @@ The only thing it provides is the ViewModel to View functionality along with som
 
 Thus, in general the View is usually a widget layout for one screen of the app. It doesn’t contain any logic or state, though. That is contained in the View Model, which doesn’t know any specific details about the View.
 
-![image15](https://user-images.githubusercontent.com/68644104/128574379-30680e7e-9e32-4cae-b9cc-a41078db1e63.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/68644104/128574379-30680e7e-9e32-4cae-b9cc-a41078db1e63.png" width="70%">
+</p>
 
 So we create a new View Model for every screen on our app. The Services are accessible globally, though, so they stay the same. A multi-screen app would be structured something like this:
 
-![image2](https://user-images.githubusercontent.com/68644104/128574383-8de1b409-2f9c-4ff2-8d5e-f8e32ce44bc8.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/68644104/128574383-8de1b409-2f9c-4ff2-8d5e-f8e32ce44bc8.png" width="70%">
+</p>
