@@ -95,3 +95,12 @@ lib
 |
 +----main.dart
 ```
+
+## Resources
+- [Youtube Playlist](https://www.youtube.com/watch?v=DO8le1W_HqQ&list=PLdTodMosi-BwM4XkagNwe4KADOMWQS5X-)
+
+- [Video with changes (watch after the playlist)](https://www.youtube.com/watch?v=1WW8xHhZvyA) 
+
+- [Github](https://github.com/FilledStacks/stacked)
+
+- [Blog](https://www.filledstacks.com/)
