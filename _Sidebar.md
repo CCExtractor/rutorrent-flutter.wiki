@@ -1,8 +1,17 @@
+# Introduction
+### [Home](/CCExtractor/rutorrent-flutter/wiki/Home)	 
+
+# Requirements	
+### [Requirements and Usage](/CCExtractor/rutorrent-flutter/wiki/Requirements-&-Usage)	
+
+# Setup and Configuration	
+### [Getting Started](/CCExtractor/rutorrent-flutter/wiki/Setup-&-Configuration)	
+
+# Architecture	
+### [Overview](/CCExtractor/rutorrent-flutter/wiki/Architecture)	
+
 # Testing	
- [Coming Soon](Testing)
+### _coming soon_	
 
-# APIs
- [Coming Soon](API)
-
-# GSoC 2021
- [Coming Soon](GSoC-2021)
+# Contribution
+### [Contribution Guidelines and Development Practices](/CCExtractor/rutorrent-flutter/wiki/Contribution-Guidelines-&-Development-Practices)
