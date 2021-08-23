@@ -11,7 +11,7 @@
 ### [Overview](/CCExtractor/rutorrent-flutter/wiki/Architecture)	
 
 # Testing	
-### [Getting Started](/CCExtractor/rutorrent-flutter/wiki/Testing)	
+### [Guidelines](/CCExtractor/rutorrent-flutter/wiki/Testing)	
 
 # Contribution
 ### [Contribution Guidelines and Development Practices](/CCExtractor/rutorrent-flutter/wiki/Contribution-Guidelines-&-Development-Practices)
