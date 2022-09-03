@@ -11,7 +11,10 @@
 ### [Overview](/CCExtractor/rutorrent-flutter/wiki/Architecture)	
 
 # Testing	
-### [Guidelines](/CCExtractor/rutorrent-flutter/wiki/Testing)	
+### [Guidelines](/CCExtractor/rutorrent-flutter/wiki/Testing)
+
+# Implementation Blogs	
+### [Autodl IRSSI Notification Stream implementation](/CCExtractor/rutorrent-flutter/wiki/Autodl-IRSSI-Notification-Stream-implementation)
 
 # Contribution
 ### [Contribution Guidelines and Development Practices](/CCExtractor/rutorrent-flutter/wiki/Contribution-Guidelines-&-Development-Practices)
