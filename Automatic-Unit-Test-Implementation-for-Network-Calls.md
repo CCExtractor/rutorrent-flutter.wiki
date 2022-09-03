@@ -4,7 +4,7 @@ The implementation as well as the file structure for the tests will be similar t
 
 ![324444444](https://user-images.githubusercontent.com/47276307/188279565-808dca3f-eb1c-42c5-b5d8-7af93f68053b.png)
 
-To stub network calls we will create an extension class to the ```MockIOClient``` and override the ```post()``` and ```get()``` calls of this class. This will enable us to return the required test data response since we are not making actual network calls. 
+To stub network calls we will create an extension class to the ```MockIOClient``` in the ```mock_ioclient.data``` file and override the ```post()``` and ```get()``` calls of this class. This will enable us to return the required test data response since we are not making actual network calls. 
 
 Once we override these functions we can use a simple switch statement to return the correct data depending upon the call arguments. 
 
