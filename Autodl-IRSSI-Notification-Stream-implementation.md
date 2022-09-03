@@ -39,3 +39,6 @@ To make sure this change take place we would then have to either send a PR to th
 I went ahead with the initial solution that came in mind by figuring out a way to scrape dynamic websites. Here's how, we can load an invisible in-app browser in the flutter app, wait for it to initialize and then scrape the website loaded in the in-app browser. And that is exactly how I implemented the solution which can be seen here.
 
 https://github.com/CCExtractor/rutorrent-flutter/blob/0ffb981302ede3f81fbd7b0272354b62c6527a6e/lib/ui/views/IRSSI/IRSSI_view.dart#L34-L52
+
+
+<img src="https://user-images.githubusercontent.com/47276307/188281182-8f1a952d-004c-463a-ba16-7579db610984.png" alt="Girl in a jacket" width="300" height="600">
