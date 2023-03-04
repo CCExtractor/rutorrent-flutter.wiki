@@ -18,12 +18,14 @@ cd rutorrent-flutter
 flutter doctor
 ```
 
-4. For IOS
+4. ### [Setting up the .env file](/CCExtractor/rutorrent-flutter/wiki/Setting-up-the-.env-file)	
+
+5. For IOS
 - Uncomment ```platform :ios, '10.0'``` from ios/Podfile if commented
 - cd into the new ios directory ```cd ios```
 - From the ios directory ```pod install --verbose```
 
-5. Run the app:
+6. Run the app:
 
 ```bash
 flutter run
