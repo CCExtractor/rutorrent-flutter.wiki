@@ -18,7 +18,8 @@ cd rutorrent-flutter
 flutter doctor
 ```
 
-4. ### [Setting up the .env file](/CCExtractor/rutorrent-flutter/wiki/Setting-up-the-.env-file)	
+4. [Set up the .env file](/CCExtractor/rutorrent-flutter/wiki/Setting-up-the-.env-file)	
+
 
 5. For IOS
 - Uncomment ```platform :ios, '10.0'``` from ios/Podfile if commented
