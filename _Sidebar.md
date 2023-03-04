@@ -5,7 +5,8 @@
 ### [Requirements and Usage](/CCExtractor/rutorrent-flutter/wiki/Requirements-&-Usage)	
 
 # Setup and Configuration	
-### [Getting Started](/CCExtractor/rutorrent-flutter/wiki/Setup-&-Configuration)	
+### [Getting Started](/CCExtractor/rutorrent-flutter/wiki/Setup-&-Configuration)
+### [Setting up the .env file](/CCExtractor/rutorrent-flutter/wiki/Setting-up-the-.env-file)	
 
 # Architecture	
 ### [Overview](/CCExtractor/rutorrent-flutter/wiki/Architecture)	
