@@ -31,3 +31,10 @@ flutter doctor
 ```bash
 flutter run
 ```
+
+7. Login to a seedbox
+
+- Once you run the app you should be greeted with the [Login Page](https://github.com/CCExtractor/rutorrent-flutter#app-preview)
+- You can use the credentials of your Seedbox (URL, username and password) if you have a Seedbox account
+- Incase you do not have one, you'll have to run a Seedbox locally using a docker image.
+- Refer [this article](https://buildwithmalik.medium.com/%EF%B8%8F-getting-started-with-rutorrent-flutter-setup-and-configuration-be183632cbce) for more info
